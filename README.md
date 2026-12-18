@@ -1,12 +1,27 @@
 # Kirity Cao
 
-Quantitative finance and applied econometrics, in Python.
+[简体中文](README.zh-CN.md)
 
-Reproducible analysis of valuation, risk and trade data: tested code, traceable sources, explicit assumptions.
+I use financial statements, market data and official statistics to study valuation, investment risk and economic policy. Each study includes a report in English and Chinese, data notes and Python code.
 
-## Projects
+## Valuation and risk
 
-- [equity-valuation-risk-analysis](https://github.com/Kirities/equity-valuation-risk-analysis): two-stage dividend discounting and covariance estimation, Novo Nordisk vs Eli Lilly
-- [disclosure-based-capital-analysis](https://github.com/Kirities/disclosure-based-capital-analysis): CET1 decomposition and reverse stress testing, Affin Hwang Investment Bank
-- [singapore-fdi-dynamic-inference](https://github.com/Kirities/singapore-fdi-dynamic-inference): autoregressive errors and HAC-robust inference on Singapore FDI
-- [ces-trade-reallocation](https://github.com/Kirities/ces-trade-reallocation): CES model of tariff shocks and trade reallocation, Vietnam
+- [Cash flow and equity valuation](https://github.com/Kirities/equity-valuation-risk-analysis) — How much cash did Novo Nordisk and Eli Lilly retain after capital spending, and how sensitive are their valuations to terminal growth?
+
+- [Bank capital adequacy](https://github.com/Kirities/disclosure-based-capital-analysis) — Why did Affin Hwang’s capital ratio rise while its credit risk-weighted assets increased?
+
+- [Portfolio choice](https://github.com/Kirities/two-asset-portfolio-frontier) — How much does optimizing a two-stock portfolio improve on equal weights?
+
+## International investment and trade
+
+- [Foreign investment in Singapore](https://github.com/Kirities/singapore-fdi-dynamic-inference) — How much of the association between financial depth and FDI survives adjustment for a common time trend?
+
+- [Vietnam in U.S. trade](https://github.com/Kirities/ces-trade-reallocation) — How much of Vietnam’s export growth came from gaining market share in the United States?
+
+## Housing, energy and fiscal policy
+
+- [Australian housing](https://github.com/Kirities/australian-housing-market-adjustment) — Why did turnover fall in 2023 even as more homes changed hands?
+
+- [Public debt in Germany and France](https://github.com/Kirities/european-energy-shock-fiscal-dynamics) — How did nominal GDP growth and fiscal balances shape debt ratios after 2021?
+
+- [Fuel subsidies in Malaysia](https://github.com/Kirities/malaysia-oil-shock-transmission) — How did the oil price shock affect motorists and the public budget?
