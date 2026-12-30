@@ -2,7 +2,7 @@
 
 Business analytics, financial modeling and applied econometrics.
 
-I use Python to analyze financial statements and market data, and Java to build tools like [Arcane Repository](https://github.com/Kirities/arcane_repository), an inventory management mod for Minecraft.
+I work with Python and Java. My research focuses on company valuation, market trends and financial risk.
 
 ## Selected projects
 
