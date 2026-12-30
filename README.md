@@ -1,12 +1,14 @@
 # Kirity Cao
 
-Quantitative finance and applied econometrics, in Python.
+Business analytics, financial modeling and applied econometrics.
 
-Reproducible analysis of valuation, risk and trade data: tested code, traceable sources, explicit assumptions.
+I use Python to analyze financial statements and market data, with a focus on what drives profitability, market share and risk.
 
-## Projects
+## Selected projects
 
-- [equity-valuation-risk-analysis](https://github.com/Kirities/equity-valuation-risk-analysis): two-stage dividend discounting and covariance estimation, Novo Nordisk vs Eli Lilly
-- [disclosure-based-capital-analysis](https://github.com/Kirities/disclosure-based-capital-analysis): CET1 decomposition and reverse stress testing, Affin Hwang Investment Bank
-- [singapore-fdi-dynamic-inference](https://github.com/Kirities/singapore-fdi-dynamic-inference): autoregressive errors and HAC-robust inference on Singapore FDI
-- [ces-trade-reallocation](https://github.com/Kirities/ces-trade-reallocation): CES model of tariff shocks and trade reallocation, Vietnam
+- [equity-valuation-risk-analysis](https://github.com/Kirities/equity-valuation-risk-analysis) — Cash flow analysis and dividend discount models for Novo Nordisk and Eli Lilly
+- [ces-trade-reallocation](https://github.com/Kirities/ces-trade-reallocation) — Market share gains and tariff scenarios for Vietnam’s exports to the U.S.
+- [disclosure-based-capital-analysis](https://github.com/Kirities/disclosure-based-capital-analysis) — Capital adequacy and reverse stress testing at Affin Hwang Investment Bank
+- [singapore-fdi-dynamic-inference](https://github.com/Kirities/singapore-fdi-dynamic-inference) — Testing whether private credit helps predict FDI inflows in Singapore
+
+[LinkedIn](https://www.linkedin.com/in/caoz/)
